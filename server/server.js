@@ -12,7 +12,7 @@ const io = socketIo(server, {
   cors: {
     origin: [
       "http://localhost:3000",
-      "https://client-8h9pyajy7-okmittxls-projects.vercel.app",
+      "https://client-4zul2zcjd-okmittxls-projects.vercel.app",
       "https://*.vercel.app",
       "https://*.onrender.com"
     ],
@@ -25,7 +25,7 @@ const io = socketIo(server, {
 app.use(cors({
   origin: [
     "http://localhost:3000",
-    "https://client-8h9pyajy7-okmittxls-projects.vercel.app",
+    "https://client-4zul2zcjd-okmittxls-projects.vercel.app",
     "https://*.vercel.app",
     "https://*.onrender.com"
   ],
